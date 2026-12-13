@@ -24,7 +24,7 @@ ieee14-stealthy-fdia-benchmark/
 ├── detectors.py           # BDD residual baseline, Isolation Forest, and Autoencoder
 ├── evaluate.py            # Chronological split, benign-only scaling, and metrics
 ├── run_benchmark.py       # End-to-end benchmark runner
-├── tests/
+├── tests
 │   └── test_pipeline.py   # Fast pytest smoke test
 └── results/
     └── sample_metrics.csv # Summary output from run_benchmark.py
